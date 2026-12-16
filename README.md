@@ -1,9 +1,8 @@
 # ssunsky.github.io
 
-个人项目演示站点：
+个人项目页面：
 
-- `/`：项目演示入口
-- `/bioagent/`：生信 Agent 与科研问答系统（静态演示）
-- `/bio-db-platform-demo/`：生信建库自动化平台（静态演示，独立仓库）
+- `/`：两个小项目的入口
+- `/bioagent/`：BioAgent 生信知识问答的静态页面
 
-说明：本仓库仅包含脱敏/模拟的前端演示，不含公司真实代码与数据。
+另一个项目 `bio-db-platform` 的源码在 `ssunsky/bio-db-platform` 仓库。

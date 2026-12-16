@@ -3,25 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>桑琦的项目演示</title>
+  <title>桑琦的项目</title>
   <link rel="icon" type="image/svg+xml" href="logo.svg" />
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; background: #f4f8ff; color: #0b2a6b; }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 34px 20px; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 34px 20px; }
     .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
     .brand img { width: 44px; height: 44px; border-radius: 12px; }
     .brand b { display: block; font-size: 18px; line-height: 1.2; }
     .brand small { font-size: 12px; color: #5b6b82; }
-    h1 { font-size: 28px; margin: 0 0 6px; }
+    h1 { font-size: 26px; margin: 0 0 6px; }
     .sub { color: #5b6b82; margin: 0 0 20px; font-size: 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
     .card { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid #e2e8f2; border-radius: 14px; padding: 18px; box-shadow: 0 6px 22px rgba(15,42,107,.06); transition: .18s; }
     .card:hover { transform: translateY(-3px); border-color: #2563eb; box-shadow: 0 12px 28px rgba(37,99,235,.14); }
     .tag { display: inline-block; font-size: 11px; color: #1d4ed8; background: #eaf1ff; border-radius: 999px; padding: 2px 9px; margin-bottom: 8px; }
     .card h2 { font-size: 17px; margin: 0 0 6px; color: #0b2a6b; }
     .card p { font-size: 13px; color: #5b6b82; line-height: 1.65; margin: 0 0 10px; }
-    .card span.go { font-size: 13px; color: #1d4ed8; font-weight: 600; }
+    .links { display: flex; gap: 14px; font-size: 13px; font-weight: 600; }
+    .links a { color: #1d4ed8; text-decoration: none; }
+    .links a:hover { text-decoration: underline; }
     .foot { margin-top: 24px; font-size: 12px; color: #5b6b82; line-height: 1.8; }
     .foot a { color: #334155; }
   </style>
@@ -31,36 +33,34 @@
     <div class="brand">
       <img src="logo.svg" alt="logo" />
       <div>
-        <b>桑琦的项目演示</b>
-        <small>AI 应用工程师求职作品</small>
+        <b>桑琦的项目</b>
+        <small>个人练习作品</small>
       </div>
     </div>
-    <h1>项目演示入口</h1>
-    <p class="sub">静态演示，数据为模拟，不连接后端</p>
+    <h1>两个小项目</h1>
+    <p class="sub">都是自己利用业余时间写的，页面里的数据为示例数据</p>
     <div class="grid">
-      <a class="card" href="./bioagent/">
-        <span class="tag">Agent / RAG / Skill</span>
-        <h2>生信 Agent 与科研问答系统</h2>
-        <p>面向蛋白组与修饰组云平台客户：知识库问答、52 个分析模块推荐、Agent 路由、Skill 测试与评测，支持中英文切换。</p>
-        <span class="go">进入演示</span>
-      </a>
-      <a class="card" href="https://ssunsky.github.io/bio-db-platform-demo/">
-        <span class="tag">FastAPI / 自动化</span>
-        <h2>生信建库自动化平台</h2>
-        <p>多源蛋白数据库自动化构建：UniProt、NCBI、转录组、基因组、宏蛋白组与用户数据，支持需求解析、同源比对、描述补充、去冗余缩库、ORF 翻译、任务交付、数据库查询与用户管理。</p>
-        <span class="go">进入演示</span>
-      </a>
-      <a class="card" href="https://github.com/ssunsky/bioagent">
-        <span class="tag">GitHub</span>
-        <h2>源码仓库</h2>
-        <p>生信 Agent 与科研问答系统：FastAPI + BM25 检索 + 模块目录 + Skill 注册表与测试 + 评测脚本。</p>
-        <span class="go">查看 GitHub</span>
-      </a>
+      <div class="card">
+        <span class="tag">Python / FastAPI / BM25</span>
+        <h2>BioAgent 生信知识问答</h2>
+        <p>把蛋白组、修饰组常见分析模块的说明和结果解读整理成文档库，做了 BM25 检索问答、52 个模块推荐和 3 个 Skill 测试。页面支持中英文切换。</p>
+        <div class="links">
+          <a href="./bioagent/">打开页面</a>
+          <a href="https://github.com/ssunsky/bioagent" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="tag">Python / FastAPI / SQLite</span>
+        <h2>蛋白数据库建库平台</h2>
+        <p>输入自然语言或 UniProt / NCBI 链接，解析成结构化任务并生成预检表单；确认后自动下载序列、清洗 FASTA、去重并打包，同时记录 manifest 和统计信息。</p>
+        <div class="links">
+          <a href="https://github.com/ssunsky/bio-db-platform" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
     </div>
     <div class="foot">
-      静态演示为脱敏或模拟版本，不含公司真实代码、客户数据或私有算法库。<br>
       GitHub：<a href="https://github.com/ssunsky/bioagent">ssunsky/bioagent</a> ·
-      <a href="https://github.com/ssunsky/bio-db-platform-demo">ssunsky/bio-db-platform-demo</a>
+      <a href="https://github.com/ssunsky/bio-db-platform">ssunsky/bio-db-platform</a>
     </div>
   </div>
 </body>
